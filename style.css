@@ -522,6 +522,17 @@ form {
 
   .hero {
     flex-direction: column;
+    min-height: auto;
+    padding-top: 40px;
+    text-align: center;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-buttons {
+    justify-content: center;
   }
 
   .services-grid,
@@ -536,6 +547,19 @@ form {
   .floating-info {
     display: none;
     /* Simplify on mobile */
+  }
+
+  section {
+    padding: 40px 20px;
+  }
+
+  .section-title {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+  }
+
+  .about-office-img {
+    margin-top: 30px;
   }
 }
 
@@ -560,6 +584,19 @@ form {
     gap: 20px;
     flex-wrap: wrap;
     justify-content: center;
+  }
+
+  .contact-form {
+    padding: 25px;
+  }
+
+  .map-img {
+    height: 300px;
+  }
+
+  .btn-primary, .btn-secondary {
+    padding: 10px 20px;
+    font-size: 0.85rem;
   }
 }
 
